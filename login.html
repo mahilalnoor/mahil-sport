@@ -1,0 +1,232 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>تسجيل الدخول - MAHIL SPORT</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+/* PAGE */
+
+body{
+height:100vh;
+
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+/* BACKGROUND IMAGE */
+
+.bg{
+
+position:fixed;
+
+top:0;
+left:0;
+
+
+width:100%;
+height:100%;
+
+object-fit:cover;
+
+z-index:-1;
+
+}
+
+/* LOGIN BOX */
+
+.card{
+
+
+width:340px;
+
+padding:40px;
+
+background:rgba(0,0,0,0.8);
+
+border-radius:15px;
+
+border:1px solid rgba(255,0,0,0.6);
+
+box-shadow:0 15px 40px 
+
+rgba(0,0,0,0.7);
+
+text-align:center;
+
+animation:fadeIn 1s ease;
+
+}
+
+/* TITLE */
+
+.card h2{
+
+color:#ff2a2a;
+
+
+margin-bottom:20px;
+
+}
+
+/* INPUT */
+
+input{
+
+width:100%;
+
+padding:12px;
+
+margin:10px 0;
+
+border-radius:8px;
+
+border:1px solid rgba(255,0,0,0.4);
+
+background:#111;
+
+color:white;
+
+outline:none;
+
+transition:0.3s;
+
+}
+
+/* INPUT FOCUS */
+
+input:focus{
+
+border-color:red;
+
+box-shadow:0 0 10px rgba(255,0,0,0.6);
+
+}
+
+/* BUTTON */
+
+button{
+
+width:100%;
+
+padding:12px;
+
+margin-top:10px;
+
+border:none;
+
+
+border-radius:8px;
+
+background:#ff2a2a;
+
+color:white;
+
+font-weight:bold;
+
+cursor:pointer;
+
+transition:0.3s;
+
+}
+
+/* BUTTON HOVER */
+
+button:hover{
+
+background:#cc0000;
+
+transform:translateY(-2px);
+
+}
+
+/* LINK */
+
+
+.link{
+
+margin-top:15px;
+
+color:#ccc;
+
+font-size:14px;
+
+}
+
+.link a{
+
+color:#ff2a2a;
+
+text-decoration:none;
+
+font-weight:bold;
+
+}
+
+/* ANIMATION */
+
+@keyframes fadeIn{
+
+from{
+
+opacity:0;
+transform:translateY(40px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- صورة الخلفية -->
+
+<img src="images/login-bg.jpg.jpg" class="bg">
+
+<div class="card">
+
+<h2>تسجيل الدخول</h2>
+
+<input type="text" placeholder="اسم المستخدم أو البريد الإلكتروني">
+
+<input type="password" placeholder="كلمة المرور">
+
+<a href="home.html">
+<button>الدخول للمتجر</button>
+</a>
+
+<div class="link">
+
+
+ليس لديك حساب؟
+
+<a href="signup.html">إنشاء حساب جديد</a>
+
+</div>
+
+</div>
+
+</body>
+
+</html>

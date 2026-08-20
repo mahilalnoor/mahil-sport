@@ -1,0 +1,242 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>إنشاء حساب - MAHIL SPORT</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+/* الصفحة */
+
+body{
+
+height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+background:#111;
+
+}
+
+/* صورة الخلفية */
+
+
+.bg{
+
+position:fixed;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+height:100%;
+
+object-fit:cover;
+
+z-index:-2;
+
+}
+
+/* طبقة تغميق */
+
+.overlay{
+
+position:fixed;
+
+top:0;
+
+
+left:0;
+
+width:100%;
+
+height:100%;
+
+background:rgba(0,0,0,0.6);
+
+z-index:-1;
+
+}
+
+/* مربع التسجيل */
+
+.card{
+
+width:360px;
+
+padding:40px;
+
+background:rgba(0,0,0,0.85);
+
+border-radius:15px;
+
+border:1px solid rgba(255,0,0,0.5);
+
+box-shadow:0 0 20px rgba(255,0,0,0.3);
+
+text-align:center;
+
+}
+
+/* العنوان */
+
+.card h2{
+
+
+color:#ff2a2a;
+
+margin-bottom:20px;
+
+}
+
+/* الحقول */
+
+input{
+
+width:100%;
+
+padding:12px;
+
+margin:8px 0;
+
+border-radius:8px;
+
+border:1px solid rgba(255,0,0,0.4);
+
+background:#111;
+
+color:white;
+
+outline:none;
+
+transition:.3s;
+
+}
+
+input:focus{
+
+border-color:red;
+
+box-shadow:0 0 10px rgba(255,0,0,0.5);
+
+}
+
+/* زر */
+
+button{
+
+width:100%;
+
+padding:12px;
+
+margin-top:10px;
+
+border:none;
+
+
+border-radius:8px;
+
+background:#ff2a2a;
+
+color:white;
+
+font-weight:bold;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+button:hover{
+
+background:#c40000;
+
+transform:translateY(-2px);
+
+}
+
+/* رابط */
+
+.link{
+
+
+margin-top:15px;
+
+color:#ccc;
+
+font-size:14px;
+
+}
+
+.link a{
+
+color:#ff2a2a;
+
+text-decoration:none;
+
+font-weight:bold;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- صورة الخلفية -->
+
+
+<img src="images/login-bg.jpg.jpg" class="bg">
+
+<div class="overlay"></div>
+
+<div class="card">
+
+<h2>إنشاء حساب جديد</h2>
+
+<input type="text" placeholder="اسم المستخدم">
+
+<input type="email" placeholder="البريد الإلكتروني">
+
+<input type="tel" placeholder="رقم الهاتف">
+
+<input type="password" placeholder="كلمة المرور">
+
+<input type="password" placeholder="تأكيد كلمة المرور">
+
+
+<button>إنشاء الحساب</button>
+
+<div class="link">
+
+لديك حساب بالفعل؟
+
+<a href="login.html">تسجيل الدخول</a>
+
+</div>
+
+</div>
+
+</body>
+
+</html>

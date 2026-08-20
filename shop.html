@@ -1,0 +1,643 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>المتجر | MAHIL SPORT</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:#111;
+color:white;
+}
+
+
+/* NAVBAR */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 50px;
+background:black;
+}
+
+.logo{
+
+font-size:24px;
+color:#ff2a2a;
+font-weight:bold;
+}
+
+.nav-links a{
+color:white;
+text-decoration:none;
+margin:0 10px;
+}
+
+/* HERO */
+
+.hero{
+
+height:300px;
+
+background:url("images/stadium.jpg") center/cover no-repeat;
+
+display:flex;
+align-items:center;
+justify-content:center;
+
+font-size:32px;
+
+font-weight:bold;
+
+}
+
+/* PRODUCTS */
+
+.products{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+
+
+gap:30px;
+
+padding:40px;
+
+}
+
+.product{
+
+background:#1a1a1a;
+
+border-radius:12px;
+
+overflow:hidden;
+
+box-shadow:0 0 20px rgba(255,0,0,0.3);
+
+transition:.3s;
+
+}
+
+.product:hover{
+
+transform:translateY(-6px);
+
+box-shadow:0 0 30px rgba(255,0,0,0.7);
+
+}
+
+.product img{
+
+width:100%;
+
+height:260px;
+
+object-fit:cover;
+
+}
+
+.product-info{
+
+padding:15px;
+
+text-align:center;
+
+}
+
+.price{
+
+color:#ff2a2a;
+
+
+font-weight:bold;
+
+margin:10px 0;
+
+}
+
+.product a{
+
+display:inline-block;
+
+background:#ff2a2a;
+
+padding:8px 16px;
+
+border-radius:6px;
+
+text-decoration:none;
+
+color:white;
+
+}
+
+/* FOOTER */
+
+footer{
+
+
+background:black;
+
+padding:20px;
+
+text-align:center;
+
+margin-top:40px;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="navbar">
+
+<div class="logo">MAHIL SPORT</div>
+
+<div class="nav-links">
+
+<a href="home.html">الرئيسية</
+
+a>
+
+<a href="shop.html">المتجر</a>
+
+</div>
+
+</div>
+
+<div class="hero">
+
+كل المنتجات
+
+</div>
+
+<div class="products">
+
+<!-- برشلونة -->
+
+<div class="product">
+
+<img src="images/trames/barca-home.jpg.jpg">
+
+<div class="product-info">
+
+<h3>قميص برشلونة الأساسي</h3>
+
+<p class="price">$65</p>
+
+<a href="product.html?name=قميص برشلونة الأساسي&price=65&img=images/trames/barca-home.jpg.jpg">
+
+عرض المنتج
+
+</a>
+
+</div>
+
+</div>
+
+<div class="product">
+
+<img src="images/trames/barca-away.jpg.jpg">
+
+<div class="product-info">
+
+<h3>قميص برشلونة الاحتياطي</h3>
+
+<p class="price">$60</p>
+
+<a href="product.html?name=قميص برشلونة الاحتياطي&price=60&img=images/trames/barca-away.jpg.jpg">
+
+عرض المنتج
+
+</a>
+
+</div>
+
+</div>
+
+<div class="product">
+
+<img src="images/trames/barca-third.jpg.jpg">
+
+<div class="product-info">
+
+<h3>قميص برشلونة الثالث</h3>
+
+<p class="price">$62</p>
+
+<a href="product.html?name=قميص برشلونة الثالث&price=62&img=images/trames/barca-third.jpg.jpg">
+
+عرض المنتج
+
+</a>
+
+
+</div>
+
+</div>
+
+<div class="product">
+
+<img src="images/trames/barca-training.jpg.jpg">
+
+<div class="product-info">
+
+<h3>قميص تدريب برشلونة</h3>
+
+
+<p class="price">$55</p>
+
+<a href="product.html?name=قميص تدريب برشلونة&price=55&img=images/trames/barca-training.jpg.jpg">
+
+عرض المنتج
+
+</a>
+
+</div>
+
+</div>
+
+<!-- ريال مدريد -->
+
+<div class="product">
+
+<img src="images/trames/real-madrid/real-home.jpg.jpg">
+
+<div class="product-info">
+
+
+<h3>قميص ريال مدريد الأساسي</h3>
+
+<p class="price">$70</p>
+
+<a href="product.html?name=قميص ريال مدريد الأساسي&price=70&img=images/trames/real-madrid/real-home.jpg.jpg">
+
+عرض المنتج
+
+
+</a>
+
+</div>
+
+</div>
+
+<div class="product">
+
+<img src="images/trames/real-madrid/real-away.jpg.jpg">
+
+<div class="product-info">
+
+<h3>قميص ريال مدريد الاحتياطي</h3>
+
+<p class="price">$65</p>
+
+<a href="product.html?name=قميص ريال مدريد الاحتياطي&price=65&img=images/trames/real-madrid/real-away.jpg.jpg">
+
+عرض المنتج
+
+</a>
+
+</div>
+
+</div>
+
+<div class="product">
+
+<img src="images/trames/real-madrid/real-third.jpg.jpg">
+
+
+<div class="product-info">
+
+<h3>قميص ريال مدريد الثالث</h3>
+
+<p class="price">$64</p>
+
+<a href="product.html?name=قميص ريال مدريد الثالث&price=64&img=images/trames/real-madrid/real-third.jpg.jpg">
+
+
+عرض المنتج
+
+</a>
+
+</div>
+
+</div>
+
+<div class="product">
+
+<img src="images/trames/real-madrid/real-
+
+training.jpg.jpg">
+
+<div class="product-info">
+
+<h3>قميص تدريب ريال مدريد</h3>
+
+<p class="price">$58</p>
+
+<a href="product.html?name=قميص تدريب ريال مدريد&price=58&img=images/trames/real-madrid/real-
+
+training.jpg.jpg">
+
+عرض المنتج
+
+</a>
+
+</div>
+
+</div>
+
+<!-- مانشستر يونايتد -->
+
+<div class="product">
+
+
+<img src="images/trames/manchester-united/manu-home.jpg.jpg">
+
+<div class="product-info">
+
+<h3>قميص مانشستر يونايتد الأساسي</h3>
+
+<p class="price">$68</p>
+
+<a href="product.html?
+
+name=قميص مانشستر يونايتد الأساسي&price=68&img=images/trames/manchester-united/manu-home.jpg.jpg">
+
+عرض المنتج
+
+</a>
+
+</div>
+
+</div>
+
+<div class="product">
+
+<img src="images/trames/manchester-united/manu-away.jpg.jpg">
+
+<div class="product-info">
+
+<h3>قميص مانشستر يونايتد الاحتياطي</h3>
+
+<p class="price">$63</p>
+
+<a href="product.html?name=قميص مانشستر يونايتد الاحتياطي&price=63&img=images/trames/manchester-united/manu-away.jpg.jpg">
+
+عرض المنتج
+
+</a>
+
+</div>
+
+</div>
+
+
+<div class="product">
+
+<img src="images/trames/manchester-united/manu-third.jpg.jpg">
+
+<div class="product-info">
+
+<h3>قميص مانشستر يونايتد الثالث</h3>
+
+<p class="price">$61</p>
+
+
+<a href="product.html?name=قميص مانشستر يونايتد الثالث&price=61&img=images/trames/manchester-united/manu-third.jpg.jpg">
+
+عرض المنتج
+
+</a>
+
+</div>
+
+</div>
+
+<div class="product">
+
+<img src="images/trames/manchester-united/manu-training.jpg.jpg">
+
+<div class="product-info">
+
+<h3>قميص تدريب مانشستر يونايتد</h3>
+
+<p class="price">$55</p>
+
+<a href="product.html?name=قميص تدريب مانشستر يونايتد&price=55&img=images/trames/manchester-united/manu-training.jpg.jpg">
+
+عرض المنتج
+
+</a>
+
+</div>
+
+</div>
+
+<!-- ليفربول -->
+
+<div class="product">
+
+<img src="images/trames/liverpool/liverpool-home.jpg.jpg">
+
+<div class="product-info">
+
+
+<h3>قميص ليفربول الأساسي</h3>
+
+<p class="price">$67</p>
+
+<a href="product.html?name=قميص ليفربول الأساسي&price=67&img=images/trames/liverpool/liverpool-home.jpg.jpg">
+
+عرض المنتج
+
+
+</a>
+
+</div>
+
+</div>
+
+<div class="product">
+
+<img src="images/trames/liverpool/liverpool-away.jpg.jpg">
+
+<div class="product-info">
+
+<h3>قميص ليفربول الاحتياطي</h3>
+
+<p class="price">$62</p>
+
+<a href="product.html?name=قميص ليفربول الاحتياطي&price=62&img=images/trames/liverpool/liverpool-away.jpg.jpg">
+
+عرض المنتج
+
+</a>
+
+</div>
+
+</div>
+
+<div class="product">
+
+<img src="images/trames/liverpool/liverpool-third.jpg.jpg">
+
+
+<div class="product-info">
+
+<h3>قميص ليفربول الثالث</h3>
+
+<p class="price">$60</p>
+
+<a href="product.html?name=قميص ليفربول الثالث&price=60&img=images/trames/liverpool/liverpool-third.jpg.jpg">
+
+عرض المنتج
+
+</a>
+
+</div>
+
+</div>
+
+<div class="product">
+
+<img src="images/trames/liverpool/liverpool-training.jpg.jpg">
+
+
+<div class="product-info">
+
+<h3>قميص تدريب ليفربول</h3>
+
+<p class="price">$54</p>
+
+<a href="product.html?name=قميص تدريب ليفربول&price=54&img=images/trames/liverpool/liverpool-training.jpg.jpg">
+
+عرض المنتج
+
+</a>
+
+</div>
+
+</div>
+
+<!-- بايرن -->
+
+<div class="product">
+
+<img src="images/trames/
+
+New folder (2)/bayern-home.jpg.jpg">
+
+<div class="product-info">
+
+<h3>قميص بايرن ميونخ الأساسي</h3>
+
+<p class="price">$69</p>
+
+<a href="product.html?name=قميص بايرن ميونخ الأساسي&price=69&img=imag
+
+es/trames/New folder (2)/bayern-home.jpg.jpg">
+
+عرض المنتج
+
+</a>
+
+</div>
+
+</div>
+
+<div class="product">
+
+<img src="images/trames/New folder (2)/bayern-away.jpg.jpg">
+
+<div class="product-info">
+
+<h3>قميص بايرن ميونخ الاحتياطي</h3>
+
+<p class="price">$63</p>
+
+<a href="product.html?name=قميص بايرن ميونخ 
+
+الاحتياطي&price=63&img=images/trames/New folder (2)/bayern-away.jpg.jpg">
+
+عرض المنتج
+
+</a>
+
+</div>
+
+</div>
+
+<div class="product">
+
+
+<img src="images/trames/New folder (2)/bayern-third.jpg.jpg">
+
+<div class="product-info">
+
+<h3>قميص بايرن ميونخ الثالث</h3>
+
+<p class="price">$60</p>
+
+<a href="product.html?
+
+name=قميص بايرن ميونخ الثالث&price=60&img=images/trames/New folder (2)/bayern-third.jpg.jpg">
+
+عرض المنتج
+
+</a>
+
+</div>
+
+</div>
+
+<div class="product">
+
+<img src="images/trames/New folder (2)/bayern-training.jpg.jpg">
+
+<div class="product-info">
+
+<h3>قميص تدريب بايرن ميونخ</h3>
+
+<p class="price">$55</p>
+
+<a href="product.html?name=قميص تدريب بايرن ميونخ&price=55&img=images/trames/New folder (2)/bayern-training.jpg.jpg">
+
+عرض المنتج
+
+</a>
+
+</div>
+
+</div>
+
+
+</div>
+
+<footer>
+
+MAHIL SPORT 2026 ©
+
+</footer>
+
+</body>
+</html>
